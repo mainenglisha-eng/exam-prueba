@@ -1,0 +1,10 @@
+{
+  "name": "Cambridge Starters Test Lab",
+  "description": "An interactive English proficiency test covering Listening, Reading, Writing, Vocabulary, and Speaking with automated scoring and reporting.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
